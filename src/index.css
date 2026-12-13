@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Remplacé au chargement par la couleur réelle du fond des images */
+:root { --frame-bg: #070708; }
+
+html {
+  background: var(--frame-bg);
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.25rem;
+}
+
+body {
+  margin: 0;
+  background: var(--frame-bg);
+  color: rgb(255 255 255 / 0.92);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img, canvas { max-width: 100%; }
+
+:focus-visible {
+  outline: 2px solid var(--color-silver, #d5d8de);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
